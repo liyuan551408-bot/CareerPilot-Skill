@@ -1,0 +1,264 @@
+{
+  "provider": "HostLLM",
+  "input": {
+    "cv": [
+      {
+        "id": "E01",
+        "section": "experience",
+        "origin": "CV:Experience:L1",
+        "text": "Software Engineer 2021-01 to 2023-07: Built SQL analytics pipelines."
+      },
+      {
+        "id": "E02",
+        "section": "education",
+        "origin": "CV:Education:L1",
+        "text": "Completed BSc in Computer Science, 2020."
+      },
+      {
+        "id": "E03",
+        "section": "other",
+        "origin": "CV:Availability:L1",
+        "text": "Available up to 25 hours per week during semester."
+      }
+    ],
+    "rights": {
+      "work": true,
+      "limited_hours": true,
+      "sponsorship": false
+    },
+    "priorities": [
+      "stack",
+      "location"
+    ],
+    "jobs": [
+      {
+        "title": "Junior Backend Engineer",
+        "company": "Fern Lantern Labs",
+        "location": "Wellington",
+        "description": "SQL required (minimum 2 years experience). Completed BSc in Computer Science required. 20 hours/week across 5 days during semester.",
+        "eligibility": [],
+        "details": {
+          "listing": "verified_active"
+        },
+        "alignment": {
+          "stack": "yes",
+          "location": "yes"
+        },
+        "requirements": [
+          {
+            "id": "R01",
+            "category": "experience",
+            "term": "SQL",
+            "quote": "SQL required (minimum 2 years experience).",
+            "required": true,
+            "status": "Matched",
+            "source": 1,
+            "evidence": ["E01"],
+            "reason": "Commercial SQL experience spans 30 months (2021-01 to 2023-07)."
+          },
+          {
+            "id": "R02",
+            "category": "education",
+            "term": "BSc in Computer Science",
+            "quote": "Completed BSc in Computer Science required.",
+            "required": true,
+            "status": "Matched",
+            "source": 2,
+            "evidence": ["E02"],
+            "reason": "Completed BSc in Computer Science verified."
+          },
+          {
+            "id": "R03",
+            "category": "constraint",
+            "term": "20 hours/week across 5 days",
+            "quote": "20 hours/week across 5 days during semester.",
+            "required": true,
+            "status": "Matched",
+            "source": 3,
+            "evidence": ["E03"],
+            "reason": "20 weekly hours fits within 25 hours/week semester limit."
+          }
+        ]
+      }
+    ]
+  },
+  "facts": [
+    {
+      "fact_id": "F01",
+      "kind": "RequirementEvidence",
+      "job": 1,
+      "row": "R01",
+      "source": "ad",
+      "quote": "SQL required (minimum 2 years experience).",
+      "subject": "employer",
+      "scope": "SQL",
+      "polarity": "positive",
+      "period": "all",
+      "certainty": "Confirmed",
+      "review": false,
+      "value": {"required": true, "years": 2}
+    },
+    {
+      "fact_id": "F02",
+      "kind": "ExperienceClaim",
+      "job": 1,
+      "row": "R01",
+      "source": "E01",
+      "location": "CV:Experience:L1",
+      "quote": "Software Engineer 2021-01 to 2023-07: Built SQL analytics pipelines.",
+      "subject": "candidate",
+      "scope": "SQL",
+      "polarity": "positive",
+      "period": "past",
+      "certainty": "Confirmed",
+      "review": false,
+      "value": {}
+    },
+    {
+      "fact_id": "F03",
+      "kind": "EmploymentDuration",
+      "job": 1,
+      "row": "R01",
+      "source": "E01",
+      "location": "CV:Experience:L1",
+      "quote": "Software Engineer 2021-01 to 2023-07: Built SQL analytics pipelines.",
+      "subject": "candidate",
+      "scope": "SQL",
+      "polarity": "positive",
+      "period": "past",
+      "certainty": "Confirmed",
+      "review": false,
+      "value": {"start": "2021-01", "end": "2023-07", "relevant": true, "commercial": true}
+    },
+    {
+      "fact_id": "F04",
+      "kind": "RequirementEvidence",
+      "job": 1,
+      "row": "R02",
+      "source": "ad",
+      "quote": "Completed BSc in Computer Science required.",
+      "subject": "employer",
+      "scope": "BSc in Computer Science",
+      "polarity": "positive",
+      "period": "all",
+      "certainty": "Confirmed",
+      "review": false,
+      "value": {"required": true}
+    },
+    {
+      "fact_id": "F05",
+      "kind": "EducationClaim",
+      "job": 1,
+      "row": "R02",
+      "source": "E02",
+      "location": "CV:Education:L1",
+      "quote": "Completed BSc in Computer Science, 2020.",
+      "subject": "candidate",
+      "scope": "BSc in Computer Science",
+      "polarity": "positive",
+      "period": "past",
+      "certainty": "Confirmed",
+      "review": false,
+      "value": {"level": "bachelor", "discipline": "computer science", "status": "completed", "meets_requirement": true}
+    },
+    {
+      "fact_id": "F06",
+      "kind": "RequirementEvidence",
+      "job": 1,
+      "row": "R03",
+      "source": "ad",
+      "quote": "20 hours/week across 5 days during semester.",
+      "subject": "employer",
+      "scope": "20 hours/week across 5 days",
+      "polarity": "positive",
+      "period": "semester",
+      "certainty": "Confirmed",
+      "review": false,
+      "value": {"required": true}
+    },
+    {
+      "fact_id": "F07",
+      "kind": "AvailabilityConstraint",
+      "job": 1,
+      "row": "R03",
+      "source": "ad",
+      "quote": "20 hours/week across 5 days during semester.",
+      "subject": "employer",
+      "scope": "20 hours/week across 5 days",
+      "polarity": "positive",
+      "period": "semester",
+      "certainty": "Confirmed",
+      "review": false,
+      "value": {"weekly_hours": 20, "days_per_week": 5, "period": "semester"}
+    },
+    {
+      "fact_id": "F08",
+      "kind": "AvailabilityConstraint",
+      "job": 1,
+      "row": "R03",
+      "source": "E03",
+      "quote": "Available up to 25 hours per week during semester.",
+      "subject": "candidate",
+      "scope": "20 hours/week across 5 days",
+      "polarity": "positive",
+      "period": "semester",
+      "certainty": "Confirmed",
+      "review": false,
+      "value": {"weekly_hours": {"max": 25}, "period": "semester"}
+    }
+  ],
+  "reviews": [
+    {
+      "verifier_kind": "HostSemanticVerifier",
+      "fact_id": "F02",
+      "job": 1,
+      "row": "R01",
+      "source": "E01",
+      "quote": "Software Engineer 2021-01 to 2023-07: Built SQL analytics pipelines.",
+      "hypothesis": "Candidate has direct commercial SQL experience from 2021-01 to 2023-07.",
+      "relation": "Supported",
+      "rationale": "Explicit commercial role building SQL analytics pipelines over 30 months.",
+      "uncertainty": "None",
+      "confirmation_required": false,
+      "suggested_classification": "Matched"
+    },
+    {
+      "verifier_kind": "HostSemanticVerifier",
+      "fact_id": "F05",
+      "job": 1,
+      "row": "R02",
+      "source": "E02",
+      "quote": "Completed BSc in Computer Science, 2020.",
+      "hypothesis": "Candidate completed a BSc in Computer Science.",
+      "relation": "Supported",
+      "rationale": "Degree level, discipline and completion status match the explicit requirement.",
+      "uncertainty": "None",
+      "confirmation_required": false,
+      "suggested_classification": "Matched"
+    },
+    {
+      "verifier_kind": "HostSemanticVerifier",
+      "fact_id": "F08",
+      "job": 1,
+      "row": "R03",
+      "source": "E03",
+      "quote": "Available up to 25 hours per week during semester.",
+      "hypothesis": "Candidate semester weekly capacity accommodates 20 hours per week.",
+      "relation": "Supported",
+      "rationale": "Structured arithmetic confirms 20 <= 25 hours/week in semester period.",
+      "uncertainty": "None",
+      "confirmation_required": false,
+      "suggested_classification": "Matched"
+    }
+  ],
+  "coverage_reviews": {
+    "1": {
+      "verified": true,
+      "reviewer": "HostSemanticVerifier",
+      "total_requirements": 3,
+      "covered_ids": ["R01", "R02", "R03"],
+      "omitted_requirements": [],
+      "discrepancies": []
+    }
+  }
+}

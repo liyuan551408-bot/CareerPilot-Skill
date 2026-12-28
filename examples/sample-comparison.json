@@ -1,0 +1,99 @@
+{
+  "cv": [
+    {
+      "section": "projects",
+      "text": "Built a SQL booking service with transaction tests."
+    },
+    {
+      "section": "education",
+      "text": "BSc in Computing in progress."
+    }
+  ],
+  "rights": {
+    "sponsorship": true
+  },
+  "jobs": [
+    {
+      "title": "Graduate Developer",
+      "company": "Fern Lantern Labs",
+      "location": "Wellington",
+      "description": "SQL required. Docker preferred. Completed BSc required.",
+      "requirements": [
+        {
+          "category": "technical",
+          "term": "SQL",
+          "quote": "SQL required",
+          "required": true,
+          "status": "Matched",
+          "source": 1,
+          "reason": "Used SQL in a tested service."
+        },
+        {
+          "category": "technical",
+          "term": "Docker",
+          "quote": "Docker preferred",
+          "required": false,
+          "status": "No Evidence",
+          "source": 0,
+          "reason": "Neither project nor education mentions containers."
+        },
+        {
+          "category": "education",
+          "term": "BSc",
+          "quote": "Completed BSc required",
+          "required": true,
+          "status": "Partial",
+          "source": 2,
+          "reason": "Study is documented but completion is unverified."
+        }
+      ]
+    },
+    {
+      "title": "Junior Developer",
+      "company": "Kite Orchard",
+      "location": "Remote",
+      "description": "SQL required. No visa sponsorship.",
+      "eligibility": [
+        "No visa sponsorship."
+      ],
+      "sponsorship_policy": "Unavailable",
+      "requirements": [
+        {
+          "category": "technical",
+          "term": "SQL",
+          "quote": "SQL required",
+          "required": true,
+          "status": "Matched",
+          "source": 1,
+          "reason": "Used SQL in a tested service."
+        }
+      ]
+    },
+    {
+      "title": "Test Developer",
+      "company": "Cloud Thimble",
+      "location": "Remote",
+      "description": "SQL required. Docker preferred.",
+      "requirements": [
+        {
+          "category": "technical",
+          "term": "SQL",
+          "quote": "SQL required",
+          "required": true,
+          "status": "Matched",
+          "source": 1,
+          "reason": "Used SQL in a tested service."
+        },
+        {
+          "category": "technical",
+          "term": "Docker",
+          "quote": "Docker preferred",
+          "required": false,
+          "status": "No Evidence",
+          "source": 0,
+          "reason": "Neither project nor education mentions containers."
+        }
+      ]
+    }
+  ]
+}

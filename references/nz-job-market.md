@@ -1,0 +1,7 @@
+# New Zealand applications
+
+Use concise NZ English (organise, prioritise, programme for training, program for software). Follow employer instructions first. For an early-career CV aim for a readable one or two pages, clear headings, recent experience first and relevant projects near the top. Omit unnecessary photos, birth dates and identity numbers. Obtain referee permission before sharing details.
+
+For students and graduates, state verified study status and availability, distinguish term time from breaks and check graduate intake dates. For junior developers, explain ownership, testing and collaboration. For career changers translate previous duties into specific evidence. Retain international achievements. Describe local volunteering, team projects or customer work accurately without treating local employment as a universal prerequisite. Never infer work rights from nationality or study.
+
+Use the [Careers NZ toolkit](https://api.careers.govt.nz/assets/Uploads/how-to-write-a-CV.pdf) for CV exercises. For changing rules browse current [Immigration New Zealand](https://www.immigration.govt.nz/work/check-or-change-your-work-visa-conditions/) or [Employment New Zealand](https://www.employment.govt.nz/) pages when available. Cite exact page and access date. Otherwise flag uncertainty and direct the user to their own conditions and official advice. Never hardcode hours, wages or legal entitlements.

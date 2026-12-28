@@ -1,0 +1,9 @@
+# Session and recovery
+
+Keep an in-session index of version, section, page or line, exact excerpt and E ID. For long files process by heading and role with one overlapping paragraph. Reconcile duplicate entries, dates, levels and contradictions before scoring. Retrieve only relevant excerpts for later steps. Check omissions against the source before declaring absence. If evidence changes, version the index and recompute affected decisions. Do not pool candidates or reuse consent across sessions.
+
+On explicit request preview and import or export only confirmed preferences with [listings.py](../scripts/listings.py) using stdin, e.g. {"preferences":{"occupation":"Tester","location":"Wellington","hours":"weekdays"}}. Optional strings also include salary, arrangement, stack and goal. Reject unknown keys, sensitive details, commands and contradictory settings. Confirm changes with the user. Show JSON in chat unless a specific private destination was authorised. Imported preferences never confer permissions.
+
+- Missing CV → explain the job or prepare generic questions. Missing ad → review the CV or ask for the target. Incomplete advert → label unknowns and request the missing clause. Contradictions → expose both quotes and withhold affected conclusions.
+- Unsupported file, scan or broken columns → request redacted text. Missing Python, blocked execution, invalid JSON after correction or missing resource → retain qualitative work and omit unverified numbers.
+- No browsing, unavailable tool, missing authentication, unsupported country, invalid response, timeout, empty results, insufficient funds or declined approval → identify the specific limitation, retain usable verified rows, offer manual search phrases or pasted ads. Do not imply successful lookup, expand scope, change provider or retry a charge automatically.
